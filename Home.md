@@ -1,1 +1,1 @@
-Welcome to the HED wiki!
+Welcome to the hed-specification wiki!
