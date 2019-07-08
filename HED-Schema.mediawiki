@@ -1,6 +1,7 @@
-HED version: 7.0.2
+HED version: 7.0.3
 
 Changelog
+* 7/8/2019: v. 7.0.3: Removed the extra 'Action/Turn' node.
 * 5/18/2019: v. 7.0.2: Added centisecond and millisecond as valid time units.
 * 3/7/2018: v. 7.0.1: Added Paradigm/Psychomotor vigilance task.
 * 2/15/2018: v. 7.0.0: Removed parentheses from some paradigm tags (used hyphens instead)
@@ -683,7 +684,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Step over 
 * Step on 
 * Swallow 
-* Turn 
 * Flex 
 * Evade 
 * Shrug 
