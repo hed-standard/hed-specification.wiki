@@ -1,6 +1,7 @@
-HED version: 7.0.3
+HED version: 7.0.4
 
 Changelog
+* 8/18/2019: v. 7.0.4: Added 'extensionsAllowed' to 'Custom' and removed 'extensionsAllowed. from nodes under 'Attribute' and 'Item/Object'
 * 7/8/2019: v. 7.0.3: Removed the extra 'Action/Turn' node.
 * 5/18/2019: v. 7.0.2: Added centisecond and millisecond as valid time units.
 * 3/7/2018: v. 7.0.1: Added Paradigm/Psychomotor vigilance task.
@@ -124,12 +125,12 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Aircraft 
 **** Airplane 
 **** Helicopter 
-** Person  <nowiki>{extensionAllowed}</nowiki> 
+** Person
 *** Pedestrian 
 *** Cyclist 
 *** Mother-child 
 *** Experimenter 
-** Animal  <nowiki>{extensionAllowed}</nowiki> 
+** Animal
 ** Plant 
 *** Flower 
 *** Tree 
@@ -138,18 +139,18 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Building 
 ** Food 
 *** Water 
-** Clothing <nowiki>{extensionAllowed}</nowiki> 
+** Clothing 
 *** Personal [clothing that is on the body of the subject] 
 ** Road sign 
 ** Barrel 
 ** Cone 
 ** Speedometer 
-** Construction zone <nowiki>{extensionAllowed}</nowiki> 
-** 3D shape <nowiki>{extensionAllowed}</nowiki> 
+** Construction zone
+** 3D shape
 ** Sphere 
 ** Box 
 *** Cube 
-* 2D shape  <nowiki>{extensionAllowed} [Geometric shapes]</nowiki> 
+* 2D shape  <nowiki>[Geometric shapes]</nowiki> 
 ** Ellipse 
 *** Circle 
 ** Rectangle 
@@ -159,9 +160,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Gabor patch 
 ** Cross <nowiki>[By default a vertical-horizontal cross. For a rotated cross add Attribute/Object orientation/Rotated/ tag]</nowiki> 
 ** Single point 
-** Clock face <nowiki>{extensionAllowed}[Used to study things like hemispheric neglect. The tag is related to the clock-drawing-test]</nowiki> 
+** Clock face <nowiki>[Used to study things like hemispheric neglect. The tag is related to the clock-drawing-test]</nowiki> 
 *** <nowiki># {takesValue, unitClass=time} [Hour:min]</nowiki> 
-* Pattern <nowiki>{extensionAllowed}</nowiki> 
+* Pattern
 ** Checkerboard 
 ** Abstract 
 ** Fractal 
@@ -506,10 +507,10 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 **** <nowiki># {takesValue} [Actual paragraph]</nowiki> 
 *** Story <nowiki>[Multiple paragraphs making a detailed account]</nowiki> 
 ** Family <nowiki>{predicateType=passThrough}</nowiki> 
-*** Asian <nowiki>{extensionAllowed}</nowiki> 
+*** Asian
 **** Chinese 
 **** Japanese 
-*** Latin <nowiki>{extensionAllowed}</nowiki>  
+*** Latin
 **** English 
 **** German 
 **** French 
@@ -574,7 +575,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** Same person <nowiki>[Item such as a cup belonging to the participant]</nowiki> 
 * Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki>
-* Role <nowiki> {requireChild, extensionAllowed} [The role of the agent (participant, character, AI..)]</nowiki> 
+* Role <nowiki> {requireChild} [The role of the agent (participant, character, AI..)]</nowiki> 
 ** Leader 
 ** Follower 
 ** <nowiki># {takesValue}</nowiki> 
@@ -947,7 +948,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Real world 
 * Virtual world 
 
-'''Custom ''' <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. You can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
+'''Custom ''' <nowiki>{requireChild, extensionAllowed} [This node can be used to organize events in an alternative (parallel) hierarchy. You can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
 
 '''HED  '''  <nowiki> {requireChild} [Hierarchical Event Descriptor]</nowiki> 
 * <nowiki># {takesValue, isNumeric} [HED specification version number: normally there is no need to specify the version number in the HED string since it will be matched by default to the most recent compliant version, but this tag can be used to specify the exact HED version the HED string was based on.]</nowiki> 
