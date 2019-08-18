@@ -1,7 +1,7 @@
 HED version: 7.0.4
 
 Changelog
-* 8/18/2019: v. 7.0.4: Added 'extensionsAllowed' to 'Custom' and removed 'extensionsAllowed. from nodes under 'Attribute' and 'Item/Object'
+* 8/18/2019: v. 7.0.4: Added 'extensionsAllowed' to 'Custom' and removed 'extensionsAllowed. from nodes under 'Attribute' and 'Item/Object'. Also replaced 'per-sec' with 'per-s' in units.
 * 7/8/2019: v. 7.0.3: Removed the extra 'Action/Turn' node.
 * 5/18/2019: v. 7.0.2: Added centisecond and millisecond as valid time units.
 * 3/7/2018: v. 7.0.1: Added Paradigm/Psychomotor vigilance task.
@@ -1223,7 +1223,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** pixels  
 ** px 
 ** pixel 
-* speed <nowiki>{default=cm-per-sec}</nowiki> 
+* speed <nowiki>{default=cm-per-s}</nowiki> 
 ** m-per-s 
 ** mph 
 ** kph 
