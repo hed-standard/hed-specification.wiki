@@ -1,6 +1,7 @@
 HED version: 7.0.4
 
 Changelog
+* 9/29/2019: v. 7.0.5: Added 'Visual/Rendring type/Screen/Head-mounted display'.
 * 8/18/2019: v. 7.0.4: Added 'extensionsAllowed' to 'Custom' and removed 'extensionsAllowed. from nodes under 'Attribute' and 'Item/Object'. Also replaced 'per-sec' with 'per-s' in units.
 * 7/8/2019: v. 7.0.3: Removed the extra 'Action/Turn' node.
 * 5/18/2019: v. 7.0.2: Added centisecond and millisecond as valid time units.
@@ -266,6 +267,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Visual  
 ** Rendering type <nowiki>{requireChild, predicateType=passThrough}</nowiki> 
 *** Screen 
+**** Head-mounted display
 **** View port <nowiki> [Two or more views on the same object --- for example one from top one from street view]</nowiki> 
 ***** ID <nowiki>{predicateType=passThrough}</nowiki> 
 ****** <nowiki>#  {takesValue} [A descriptive label for the viewport] </nowiki> 
