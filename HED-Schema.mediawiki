@@ -1,4 +1,4 @@
-HED version: 7.0.4
+HED version: 7.0.5
 
 Changelog
 * 9/29/2019: v. 7.0.5: Added 'Visual/Rendring type/Screen/Head-mounted display'. Added 'extensionAllowed' to Sensory Presentation. Added 'Tone' and 'Genre' under 'Sensory presentation/Auditory/Music'.
